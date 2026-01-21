@@ -1,0 +1,1366 @@
+/* =====================================================
+   CUSTOM STYLES - WEB GASRA
+   Gas Management System Custom Styling
+   Extracted from inline styles for better maintenance
+   ===================================================== */
+
+/* =====================================================
+   1. PREMIUM PAGE HEADER
+   ===================================================== */
+.premium-page-header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    padding: 2rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 40px rgba(37, 99, 235, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.premium-page-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 250px;
+    height: 250px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.premium-page-header h1 {
+    color: white;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.premium-page-header .btn-add {
+    background: white;
+    color: #2563eb;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.premium-page-header .btn-add:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* =====================================================
+   2. PREMIUM CARD STYLES
+   ===================================================== */
+.premium-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.premium-card:hover {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.premium-card-header {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    padding: 1.5rem;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.premium-card-header h6 {
+    color: #1e293b;
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* =====================================================
+   3. TABLE STYLES
+   ===================================================== */
+.table thead th {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    padding: 1.2rem 0.75rem;
+    border: none;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Override Bootstrap thead-light */
+.table thead.thead-light th {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%) !important;
+    color: white !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    padding: 1.2rem 0.75rem;
+    border: none;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Override Bootstrap thead-dark */
+.table thead.thead-dark th {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%) !important;
+    color: white !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    padding: 1.2rem 0.75rem;
+    border: none;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.table tbody tr {
+    transition: all 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background: #f1f5f9;
+    transform: scale(1.01);
+}
+
+/* =====================================================
+   4. USER AVATAR & BADGES
+   ===================================================== */
+.user-avatar {
+    background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%) !important;
+    box-shadow: 0 2px 10px rgba(37, 99, 235, 0.3);
+}
+
+.badge {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.75rem;
+}
+
+.badge-success {
+    background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+}
+
+.badge-secondary {
+    background: linear-gradient(135deg, #64748b 0%, #475569 100%);
+}
+
+.badge-info {
+    background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+}
+
+/* =====================================================
+   5. STATISTICS CARD
+   ===================================================== */
+.stats-card {
+    background: white;
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border-left: 4px solid #2563eb;
+}
+
+.stats-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.stats-card.success {
+    border-left-color: #16a34a;
+}
+
+/* =====================================================
+   6. BUTTON STYLES
+   ===================================================== */
+.btn-warning {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    border: none;
+    color: white;
+}
+
+.btn-warning:hover {
+    background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+    color: white;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    border: none;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+}
+
+/* =====================================================
+   7. MODAL STYLES
+   ===================================================== */
+.modal .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.modal .form-label {
+    white-space: normal;
+    word-wrap: break-word;
+    display: block;
+    width: 100%;
+    min-height: auto;
+    line-height: 1.2;
+    margin-bottom: 0.25rem;
+    padding-bottom: 0;
+    overflow: visible;
+}
+
+.modal .form-control,
+.modal .form-select {
+    width: 100%;
+    min-height: 38px;
+    margin-top: 0;
+}
+
+.modal .form-text {
+    display: block;
+    margin-top: 0.5rem;
+    white-space: normal;
+}
+
+/* =====================================================
+   8. PREMIUM MODAL STYLES
+   ===================================================== */
+.premium-modal .modal-content {
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.premium-modal .modal-header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    border-radius: 20px 20px 0 0;
+    padding: 1.5rem 2rem;
+    border-bottom: none;
+}
+
+.premium-modal .modal-header .modal-title {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.premium-modal .modal-header .close {
+    color: #fff;
+    opacity: 0.9;
+    text-shadow: none;
+    font-size: 1.75rem;
+}
+
+.premium-modal .modal-body {
+    padding: 2rem;
+}
+
+.premium-modal .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.premium-modal .form-label {
+    color: #374151;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.premium-modal .form-control,
+.premium-modal .form-select {
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.premium-modal .form-control:focus,
+.premium-modal .form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.15);
+}
+
+.premium-modal .modal-footer {
+    padding: 1.5rem 2rem;
+    border-top: 2px solid #e5e7eb;
+    gap: 1rem;
+}
+
+.premium-modal .btn-premium {
+    padding: 0.75rem 1.75rem;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.premium-modal .btn-premium-primary {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.premium-modal .btn-premium-primary:hover {
+    background: linear-gradient(135deg, #1e40af, #1e3a8a);
+    transform: translateY(-2px);
+}
+
+.premium-modal .btn-premium-secondary {
+    background: #6b7280;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(107, 114, 128, 0.3);
+}
+
+.premium-modal .btn-premium-secondary:hover {
+    background: #4b5563;
+    transform: translateY(-2px);
+}
+
+.premium-modal .btn-premium-warning {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.premium-modal .btn-premium-warning:hover {
+    background: linear-gradient(135deg, #d97706, #b45309);
+    transform: translateY(-2px);
+}
+
+/* =====================================================
+   9. ADDITIONAL PREMIUM PAGE HEADER STYLES
+   ===================================================== */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+.premium-page-header .btn {
+    background: white;
+    color: #2563eb;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.premium-page-header .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    background: #f8fafc;
+}
+
+/* =====================================================
+   10. TRANSACTION BADGES & ACTION BUTTONS
+   ===================================================== */
+.transaction-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.75rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.transaction-badge.primary {
+    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+    color: #1e40af;
+}
+
+.transaction-badge.success {
+    background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%);
+    color: #15803d;
+}
+
+.transaction-badge.info {
+    background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+    color: #0369a1;
+}
+
+.action-btn-group .btn {
+    border-radius: 8px;
+    padding: 0.4rem 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.action-btn-group .btn-info {
+    background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%);
+    border: none;
+}
+
+.action-btn-group .btn-info:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(8, 145, 178, 0.4);
+}
+
+.action-btn-group .btn-warning {
+    background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+    border: none;
+}
+
+.action-btn-group .btn-warning:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.4);
+}
+
+.action-btn-group .btn-danger {
+    background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
+    border: none;
+}
+
+.action-btn-group .btn-danger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.4);
+}
+
+/* =====================================================
+   11. CUSTOMER AVATAR & EMPTY STATE
+   ===================================================== */
+.customer-avatar {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-right: 12px;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.empty-state {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.empty-state i {
+    color: #cbd5e1;
+    margin-bottom: 1.5rem;
+}
+
+.empty-state p {
+    color: #64748b;
+    font-size: 1.1rem;
+}
+
+/* =====================================================
+   12. PREMIUM CARD ADDITIONAL STYLES
+   ===================================================== */
+.premium-card .btn-group .btn {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.premium-card .btn-group .btn-danger {
+    background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
+    border: none;
+}
+
+.premium-card .btn-group .btn-danger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.4);
+}
+
+.premium-card .btn-group .btn-success {
+    background: linear-gradient(135deg, #16a34a 0%, #22c55e 100%);
+    border: none;
+}
+
+.premium-card .btn-group .btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(22, 163, 74, 0.4);
+}
+
+.premium-card .table tbody td {
+    padding: 1rem;
+    vertical-align: middle;
+    border-color: #e2e8f0;
+}
+
+/* =====================================================
+   13. EXPORT HEADER STYLES (for Report Page)
+   ===================================================== */
+.premium-export-header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    padding: 2.5rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 40px rgba(37, 99, 235, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.premium-export-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.premium-export-header h1 {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.premium-export-header p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.1rem;
+    margin: 0.5rem 0 0 0;
+    position: relative;
+    z-index: 1;
+}
+
+.export-card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    height: 100%;
+}
+
+.export-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* =====================================================
+   14. ICON BOX STYLES
+   ===================================================== */
+.icon-box {
+    background: rgba(255, 255, 255, 0.2);
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+/* =====================================================
+   15. SUBTITLE STYLES
+   ===================================================== */
+.premium-page-header .subtitle {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+}
+
+/* =====================================================
+   16. PREMIUM SIDEBAR COLLAPSE/SUBMENU STYLES
+   ===================================================== */
+
+/* Main chevron icon on Dashboard link */
+.premium-chevron-icon {
+    margin-left: auto;
+    font-size: 0.7rem;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    opacity: 0.6;
+}
+
+.premium-nav-link:hover .premium-chevron-icon {
+    opacity: 1;
+}
+
+.premium-nav-link[aria-expanded="true"] .premium-chevron-icon {
+    transform: rotate(180deg);
+    opacity: 1;
+}
+
+/* Collapse container */
+.premium-collapse-inner {
+    background: rgba(0, 0, 0, 0.15);
+    padding: 0.5rem 0;
+    margin: 0;
+    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Individual submenu items */
+.premium-collapse-item {
+    display: block;
+    width: 100%;
+    padding: 0.85rem 1rem 0.85rem 3.5rem;
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 400;
+    transition: all 0.2s ease;
+    position: relative;
+    border-left: 3px solid transparent;
+}
+
+/* Hover state */
+.premium-collapse-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.95);
+    text-decoration: none;
+    border-left-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Active state */
+.premium-collapse-item.active {
+    background: rgba(37, 99, 235, 0.2);
+    color: #ffffff;
+    font-weight: 500;
+    border-left-color: #3b82f6;
+    box-shadow: inset 0 0 0 1px rgba(59, 130, 246, 0.1);
+}
+
+/* Smooth collapse animation */
+#collapseDashboard {
+    transition: all 0.3s ease-in-out;
+}
+
+#collapseDashboard.collapsing {
+    transition: height 0.3s ease;
+}
+
+/* =====================================================
+   10. PREMIUM STAT CARDS (Dashboard Cards)
+   ===================================================== */
+.premium-stat-card {
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.premium-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+.premium-stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.premium-stat-card .card-body {
+    padding: 1.5rem;
+}
+
+.premium-stat-card .text-xs {
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+.premium-stat-card .h2,
+.premium-stat-card .h3 {
+    margin-bottom: 0.25rem;
+}
+
+/* Border left variants */
+.border-left-danger {
+    border-left: 4px solid #dc3545 !important;
+}
+
+.border-left-warning {
+    border-left: 4px solid #ffc107 !important;
+}
+
+.border-left-info {
+    border-left: 4px solid #17a2b8 !important;
+}
+
+.border-left-success {
+    border-left: 4px solid #28a745 !important;
+}
+
+.border-left-primary {
+    border-left: 4px solid #007bff !important;
+}
+
+/* Subtitle styling for page headers */
+.premium-page-header .subtitle {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1rem;
+    font-weight: 400;
+    margin-top: 0.5rem;
+}
+
+/* =====================================================
+   11. PREMIUM SIDEBAR - ELEGANT & LUXURY DESIGN
+   ===================================================== */
+
+/* Sidebar Container */
+.premium-sidebar {
+    background: #ffffff !important;
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.08);
+    width: 260px !important;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+    border-right: 1px solid #e5e7eb;
+}
+
+/* Override any conflicting sidebar styles */
+ul.sidebar,
+.sidebar {
+    background: #ffffff !important;
+}
+
+.sidebar .nav-link {
+    color: #374151 !important;
+}
+
+.premium-sidebar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 200px;
+    background: radial-gradient(ellipse at top, rgba(79, 70, 229, 0.03) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* Brand Section */
+.premium-sidebar-brand {
+    padding: 1.5rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border-bottom: 1px solid #e5e7eb;
+    position: relative;
+    z-index: 1;
+    transition: all 0.3s ease;
+}
+
+.premium-sidebar-brand:hover {
+    background: #f9fafb;
+    border-bottom-color: rgba(79, 70, 229, 0.3);
+}
+
+.premium-brand-content {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.premium-brand-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: white;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+    transition: all 0.3s ease;
+}
+
+.premium-sidebar-brand:hover .premium-brand-icon {
+    transform: rotate(-5deg) scale(1.1);
+    box-shadow: 0 12px 30px rgba(102, 126, 234, 0.6);
+}
+
+.premium-brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1f2937;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+.brand-subtitle {
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Section Label */
+.premium-sidebar-section {
+    padding: 1.5rem 1.5rem 0.5rem;
+}
+
+.premium-section-label {
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    display: block;
+}
+
+/* Navigation Items */
+.premium-sidebar .nav-item {
+    margin-bottom: 0.25rem;
+    padding: 0 0.75rem;
+}
+
+.premium-nav-link {
+    display: flex !important;
+    align-items: center;
+    padding: 0.9rem 1rem;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    color: #4b5563 !important;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 0.25rem;
+}
+
+.premium-nav-link::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(79, 70, 229, 0.05), transparent);
+    transition: left 0.5s ease;
+}
+
+.premium-nav-link:hover::before {
+    left: 100%;
+}
+
+.premium-nav-link:hover {
+    background: #f3f4f6;
+    color: #1f2937 !important;
+    transform: translateX(5px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.premium-nav-link.collapsed {
+    color: #6b7280 !important;
+}
+
+/* Active State */
+.premium-sidebar .nav-item.active > .premium-nav-link {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff !important;
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+    font-weight: 700;
+}
+
+.premium-sidebar .nav-item.active > .premium-nav-link .premium-nav-icon {
+    transform: scale(1.1);
+    color: #ffffff;
+}
+
+/* Navigation Icon */
+.premium-nav-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    margin-right: 0.75rem;
+    border-radius: 10px;
+    background: #f3f4f6;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+    color: #6b7280;
+}
+
+.premium-nav-link:hover .premium-nav-icon {
+    background: #e5e7eb;
+    transform: rotate(-5deg);
+    color: #374151;
+}
+
+.premium-sidebar .nav-item.active > .premium-nav-link .premium-nav-icon {
+    background: rgba(102, 126, 234, 0.15);
+    color: #667eea;
+}
+
+/* Navigation Text */
+.premium-nav-text {
+    flex: 1;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+/* Chevron Icon */
+.premium-chevron-icon {
+    font-size: 0.75rem;
+    transition: transform 0.3s ease;
+    opacity: 0.6;
+    margin-left: auto;
+}
+
+.premium-nav-link:not(.collapsed) .premium-chevron-icon {
+    transform: rotate(180deg);
+}
+
+/* Collapse Inner */
+.premium-collapse-inner {
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem 0 0.5rem 3.5rem;
+    gap: 0.25rem;
+    background: transparent;
+}
+
+.premium-collapse-item {
+    display: flex;
+    align-items: center;
+    padding: 0.7rem 1rem;
+    color: #6b7280 !important;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    position: relative;
+    border-left: none;
+    background: transparent;
+}
+
+.premium-collapse-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    background: #d1d5db;
+    border-radius: 50%;
+    margin-left: -1rem;
+    transition: all 0.2s ease;
+}
+
+.premium-collapse-item:hover {
+    background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+    color: #ffffff !important;
+    border-left-color: transparent;
+    transform: translateX(3px);
+    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+}
+
+.premium-collapse-item:hover::before {
+    background: #ffffff;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+.premium-collapse-item.active {
+    background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+    color: #ffffff !important;
+    font-weight: 700;
+    border-left-color: transparent;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
+}
+
+.premium-collapse-item.active::before {
+    background: #ffffff;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    width: 8px;
+    height: 8px;
+}
+
+/* Collapse Animation */
+#collapseDashboard,
+#collapseTransaksi,
+#collapseDataManagement,
+#collapseReport {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Scrollbar Styling */
+.premium-sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.premium-sidebar::-webkit-scrollbar-track {
+    background: #f9fafb;
+}
+
+.premium-sidebar::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 3px;
+}
+
+.premium-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+}
+
+/* Divider */
+.premium-sidebar .sidebar-divider {
+    border-top: 1px solid #e5e7eb;
+    margin: 1rem 1.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .premium-sidebar {
+        width: 220px !important;
+    }
+    
+    .premium-nav-text {
+        font-size: 0.9rem;
+    }
+    
+    .brand-title {
+        font-size: 1.3rem;
+    }
+}
+
+/* ========================================
+   Premium Stats Card Styling
+   ======================================== */
+.premium-stat-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    border-left: 4px solid;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.premium-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.premium-stat-card .stat-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+
+.premium-stat-card h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.premium-stat-card p {
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+}
+
+/* ========================================
+   Customer Avatar Styling
+   ======================================== */
+.customer-avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+    box-shadow: 0 2px 5px rgba(59, 130, 246, 0.3);
+}
+
+/* ========================================
+   Table Hover Effects
+   ======================================== */
+.table-hover tbody tr {
+    transition: all 0.2s ease;
+}
+
+.table-hover tbody tr:hover {
+    background: linear-gradient(to right, rgba(59, 130, 246, 0.05), rgba(59, 130, 246, 0.02));
+    transform: scale(1.01);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* ========================================
+   Empty State Styling
+   ======================================== */
+.empty-state {
+    padding: 3rem 1rem;
+}
+
+.empty-state i {
+    color: #9ca3af;
+}
+
+.empty-state p {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.empty-state small {
+    font-size: 0.9rem;
+    color: #9ca3af;
+}
+
+/* ========================================
+   Badge Enhancements
+   ======================================== */
+.badge {
+    padding: 0.4rem 0.8rem;
+    font-weight: 600;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    letter-spacing: 0.3px;
+}
+
+.badge-primary {
+    background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+    box-shadow: 0 2px 5px rgba(37, 99, 235, 0.3);
+}
+
+.badge-success {
+    background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+    box-shadow: 0 2px 5px rgba(5, 150, 105, 0.3);
+}
+
+.badge-info {
+    background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%);
+    box-shadow: 0 2px 5px rgba(8, 145, 178, 0.3);
+}
+
+.badge-warning {
+    background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+    box-shadow: 0 2px 5px rgba(217, 119, 6, 0.3);
+}
+
+.badge-danger {
+    background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
+    box-shadow: 0 2px 5px rgba(220, 38, 38, 0.3);
+}
+
+.badge-dark {
+    background: linear-gradient(135deg, #374151 0%, #4b5563 100%);
+    box-shadow: 0 2px 5px rgba(55, 65, 81, 0.3);
+}
+
+/* ========================================
+   Button Group Enhancement
+   ======================================== */
+.btn-group .btn {
+    padding: 0.6rem 1.2rem;
+    font-weight: 600;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-group .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+}
+
+/* ========================================
+   Table Danger Row
+   ======================================== */
+.table-danger {
+    background: linear-gradient(to right, rgba(220, 38, 38, 0.08), rgba(220, 38, 38, 0.02));
+    border-left: 3px solid #dc2626;
+}
+
+.table-danger:hover {
+    background: linear-gradient(to right, rgba(220, 38, 38, 0.12), rgba(220, 38, 38, 0.05)) !important;
+}
+
+/* ========================================
+   RESPONSIVE LAYOUT FIXES
+   ======================================== */
+
+/* Content Wrapper Responsive */
+#content-wrapper {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Ensure footer stays at bottom */
+.sticky-footer {
+    padding: 2rem 0;
+    flex-shrink: 0;
+    margin-top: auto;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    /* Page Heading Mobile */
+    .d-sm-flex.align-items-center {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+    }
+    
+    .d-sm-flex h1 {
+        font-size: 1.5rem !important;
+        margin-bottom: 1rem !important;
+    }
+    
+    /* Buttons on mobile */
+    .d-sm-flex .btn,
+    .d-sm-flex a.btn {
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+    
+    /* Cards responsive */
+    .card-header.py-3.d-flex {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+    }
+    
+    .card-header .btn-group,
+    .card-header > div {
+        margin-top: 0.5rem;
+        width: 100%;
+    }
+    
+    .card-header .btn {
+        width: 100%;
+        margin: 0.25rem 0;
+    }
+    
+    /* Stats cards stack on mobile */
+    .row > [class*='col-'] {
+        margin-bottom: 1rem;
+    }
+    
+    /* Table responsive */
+    .table-responsive {
+        border: 0;
+    }
+    
+    .table {
+        font-size: 0.875rem;
+    }
+    
+    .table th,
+    .table td {
+        padding: 0.5rem !important;
+        white-space: nowrap;
+    }
+    
+    /* Badge sizing on mobile */
+    .badge {
+        font-size: 0.75rem;
+        padding: 0.3rem 0.6rem;
+    }
+}
+
+@media (max-width: 576px) {
+    /* Extra small devices */
+    .container-fluid {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .h3, h3 {
+        font-size: 1.25rem;
+    }
+    
+    /* Compact table on small screens */
+    .table thead {
+        font-size: 0.75rem;
+    }
+    
+    .table tbody {
+        font-size: 0.8rem;
+    }
+}
+
+/* Tablet Responsive */
+@media (min-width: 769px) and (max-width: 1024px) {
+    #content-wrapper {
+        margin-left: 220px;
+    }
+    
+    .h3, h3 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Desktop - ensure proper sidebar spacing */
+@media (min-width: 1025px) {
+    #content-wrapper {
+        margin-left: 220px;
+    }
+    
+    body.sidebar-toggled #content-wrapper {
+        margin-left: 0;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .btn, .sidebar, .topbar, footer {
+        display: none !important;
+    }
+    
+    #content-wrapper {
+        margin: 0 !important;
+    }
+    
+    .card {
+        border: 1px solid #ddd !important;
+        box-shadow: none !important;
+    }
+}
